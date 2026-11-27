@@ -250,3 +250,10 @@ finally:
     plt.ioff()
     plt.close()
 ```
+<img width="1600" height="900" alt="WhatsApp Image 2026-11-27 at 12 56 45 PM" src="https://github.com/user-attachments/assets/c753c08c-cde2-42d0-a981-fb4a0bfb346f" />
+
+## Result:
+
+
+Thus, ROI extraction, face detection, eye detection, and real-time face detection using OpenCV were performed successfully.
+
